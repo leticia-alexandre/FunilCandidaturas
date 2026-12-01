@@ -64,13 +64,10 @@ O dashboard em Power BI tem 5 páginas, cada uma a responder a uma pergunta:
 
 ## 📁 Estrutura do repositório
 
-<!-- Ajustar à estrutura real das pastas -->
 ```
 ├── README.md
 ├── dashboard/        # ficheiro .pbix (sem dados sensíveis)
 ├── apresentacao/     # Apresentacao_FunilCandidaturas.pptx
-├── sql/              # queries utilizadas
-└── imagens/          # capturas de ecrã do dashboard
 ```
 
 ## ▶️ Como usar
